@@ -1,0 +1,46 @@
+.message {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.my-message {
+  justify-content: flex-end;
+}
+
+.their-message {
+  justify-content: flex-start;
+}
+
+.message-block {
+  max-width: 60%;
+  padding: 8px 12px;
+  border-radius: 13px;
+  position: relative;
+  color: #fff;
+}
+
+.my-message .message-block  {
+  background: #bd0218b8;
+   box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  
+}
+
+.their-message .message-block {
+  background: #bd021887;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.message-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.message-time {
+  font-size: 11px;
+  color: #999;
+  margin-top: 4px;
+  display: block;
+  text-align: right;
+}

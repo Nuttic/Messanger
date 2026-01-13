@@ -1,0 +1,13 @@
+.message-list {
+  flex: 1;
+  padding: 20px;    
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #efeae2;
+  background-color: var(--background-color);
+  margin: 10px;
+  border-radius: 20px;
+  scroll-behavior: smooth;
+}

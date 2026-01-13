@@ -1,0 +1,27 @@
+.chat-list {
+  flex: 1;
+  overflow-y: auto;
+  background-image: url(https://i.pinimg.com/736x/1d/d4/62/1dd4622143759f61c4a6ebe3fe4c762d.jpg);
+  margin: 0 10px;
+  border-radius: 20px;
+  transition: 0.2;
+ 
+}
+
+.add-chat-btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s;
+  background-color: var(--secondary-color);
+  text-align: center;
+  margin: 8px 15px;
+  /* width: 80px; */
+  height: 70px;
+  border-radius: 10px;
+  color: var(--text-color);
+}
+
+p{
+  font-size: larger;
+}
